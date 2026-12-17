@@ -2,6 +2,6 @@
 
 class Hello extends App {
 
-  println("Helloworld")
+  println("Hello, World!.")
 
 }
